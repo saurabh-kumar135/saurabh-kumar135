@@ -14,12 +14,12 @@ I am Saurabh, an **AI Systems & MCP Agent Engineer** and **Full-Stack Web Develo
 
 | Project | Description | Tech Stack |
 | --- | --- | --- |
-| [**ai-agent**](https://github.com/saurabh-kumar135/ai-agent) | Autonomous AI agent & tool-calling workflow experiments | Python, LLMs, Tool Calling |
+| [**antigravity_clone**](https://github.com/saurabh-kumar135/antigravity_clone) | LangGraph tool-calling agent orchestrator + Python/TypeScript MCP server suite (JSON-RPC 2.0, OAuth2 PKCE) | Python, TypeScript, LangGraph, MCP |
+| [**ai-agent**](https://github.com/saurabh-kumar135/ai-agent) | AgentFirst FastAPI & LangGraph workspace generating isolated multi-file code sandboxes | Python, FastAPI, LangGraph, Groq |
 | [**StudyMate**](https://github.com/saurabh-kumar135/StudyMate) | AI-powered study platform with Gemini AI tutor, quiz generation & analytics | React, Node.js, MongoDB, Gemini AI |
-| [**llm**](https://github.com/saurabh-kumar135/llm) | Transformer LLM implemented from scratch | Python, PyTorch |
-| [**antigravity_clone**](https://github.com/saurabh-kumar135/antigravity_clone) | Autonomous AI agent & tool-calling workspace orchestrator | TypeScript, Python, Tool Calling |
+| [**llm**](https://github.com/saurabh-kumar135/llm) | GPT-2 (124M–XL) from scratch, FineWeb memmap training, safety SFT, TransformerLens & Sparse Autoencoders (+ Karpathy makemore baseline) | Python, PyTorch, TransformerLens, SAEs |
 | [**HavenTo**](https://github.com/saurabh-kumar135/HavenTo-Accommodation-Booking-Platform) | Full-stack accommodation booking platform | React, Node.js, MongoDB, Express |
-| [**Sparse Autoencoders (Kaggle)**](https://www.kaggle.com/saurabhkumar135) | Mechanistic interpretability & sparse autoencoder feature analysis | PyTorch, SAEs |
+| [**Kaggle Notebooks**](https://www.kaggle.com/saurabhkumar135/code) | GPT-2 XL Safety SFT, L1 Sparse Autoencoders, Transformer Circuits & Mistral CFG Tool-Calling | PyTorch, CUDA, SAEs |
 
 ## 🤝 Connect With Me
 
