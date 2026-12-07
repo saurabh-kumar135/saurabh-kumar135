@@ -18,7 +18,7 @@ I am Saurabh, an **AI Systems & MCP Agent Engineer** and **Full-Stack Web Develo
 | [**ai-agent**](https://github.com/saurabh-kumar135/ai-agent) | AgentFirst FastAPI & LangGraph workspace generating isolated multi-file code sandboxes | Python, FastAPI, LangGraph, Groq |
 | [**StudyMate**](https://github.com/saurabh-kumar135/StudyMate) | AI-powered study platform with Gemini AI tutor, quiz generation & analytics | React, Node.js, MongoDB, Gemini AI |
 | [**llm**](https://github.com/saurabh-kumar135/llm) | GPT-2 (124M–XL) from scratch, FineWeb memmap training, safety SFT, TransformerLens & Sparse Autoencoders (+ Karpathy makemore baseline) | Python, PyTorch, TransformerLens, SAEs |
-| [**HavenTo**](https://github.com/saurabh-kumar135/HavenTo-Accommodation-Booking-Platform) | Full-stack accommodation booking platform | React, Node.js, MongoDB, Express |
+| [**HavenTo**](https://github.com/saurabh-kumar135/havento-accomodation-booking-platform) | Full-stack accommodation booking platform & React Native (Expo) mobile app | React, React Native, Node.js, MongoDB, AWS |
 | [**Kaggle Notebooks**](https://www.kaggle.com/saurabhkumar135/code) | GPT-2 XL Safety SFT, L1 Sparse Autoencoders, Transformer Circuits & Mistral CFG Tool-Calling | PyTorch, CUDA, SAEs |
 
 ## 🤝 Connect With Me
