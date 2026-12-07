@@ -1,25 +1,25 @@
 # Hi there 👋
 
-I am Saurabh, a **Full Stack Web Developer** and **Machine Learning Engineer** with a passion for building scalable web applications and intelligent systems. I am a Computer Science student at **Dr. APJ Abdul Kalam Technical University, Lucknow** (2023–2027).
-
-I love contributing to open-source projects and exploring cutting-edge technologies in AI/ML and web development.
+I am Saurabh, an **AI Systems & MCP Agent Engineer** and **Full-Stack Web Developer** building autonomous tool-calling agents, Model Context Protocol (MCP) servers, LLM/RAG pipelines, and scalable web applications. I am a Computer Science undergraduate at **Dr. APJ Abdul Kalam Technical University, Lucknow** (2023–2027).
 
 ## 🛠️ Tech Stack
 
-**Languages:** JavaScript, Python, C++, HTML/CSS  
-**Frontend:** React.js, Next.js  
-**Backend:** Node.js, Express.js  
-**Databases:** MongoDB, MySQL  
-**AI/ML:** TensorFlow, Keras, LangChain, LangGraph, Groq  
-**Tools:** Git, Docker, Vercel, Render, VS Code,Antigravity,Github-copilot
+**AI & Agentic Systems:** Model Context Protocol (MCP), JSON-RPC 2.0, LangGraph, LangChain, Groq Tool-Calling, RAG Pipelines, Mechanistic Interpretability (Sparse Autoencoders)  
+**ML / DL:** PyTorch, TensorFlow, Keras, Scikit-learn  
+**Languages:** Python, TypeScript, JavaScript (ES6+), C++, SQL, Verilog  
+**Backend & Frontend:** FastAPI, Node.js, Express.js, React.js, Next.js  
+**Databases & Infra:** MongoDB, MySQL, ChromaDB, FAISS, Docker, AWS EC2, Vercel, Git
 
 ## 🚀 Featured Projects
 
-| Project                                                                                    | Description                                                                     | Tech Stack                         |
-| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- | ---------------------------------- |
-| [**HavenTo**](https://github.com/saurabh-kumar135/HavenTo-Accommodation-Booking-Platform)   | Full-stack accommodation booking platform similar to Airbnb                     | React, Node.js, MongoDB, Express   |
-| [**StudyMate**](https://github.com/saurabh-kumar135/StudyMate)                             | AI-powered study platform with Gemini AI tutor, quiz generation & analytics     | React, Node.js, MongoDB, Gemini AI |
-| [**Brain Tumor Detection**](https://github.com/saurabh-kumar135/brain-tumor-detection)     | Medical AI system for detecting brain tumors from MRI scans using deep learning | React, Express, TensorFlow, Keras  |
+| Project | Description | Tech Stack |
+| --- | --- | --- |
+| [**ai-agent**](https://github.com/saurabh-kumar135/ai-agent) | Autonomous AI agent & tool-calling workflow experiments | Python, LLMs, Tool Calling |
+| [**StudyMate**](https://github.com/saurabh-kumar135/StudyMate) | AI-powered study platform with Gemini AI tutor, quiz generation & analytics | React, Node.js, MongoDB, Gemini AI |
+| [**llm**](https://github.com/saurabh-kumar135/llm) | Transformer LLM implemented from scratch | Python, PyTorch |
+| [**JalRakshak-AI**](https://github.com/saurabh-kumar135/JalRakshak-AI) | Edge IoT water-quality monitoring & multilingual AI governance system (UPCST Grant) | IoT, Edge AI, Python |
+| [**HavenTo**](https://github.com/saurabh-kumar135/HavenTo-Accommodation-Booking-Platform) | Full-stack accommodation booking platform | React, Node.js, MongoDB, Express |
+| [**Sparse Autoencoders (Kaggle)**](https://www.kaggle.com/saurabhkumar135) | Mechanistic interpretability & sparse autoencoder feature analysis | PyTorch, SAEs |
 
 ## 🤝 Connect With Me
 
@@ -27,7 +27,7 @@ I love contributing to open-source projects and exploring cutting-edge technolog
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saurabhkumarrajput2)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@saurabhrajput-i1k?si=XE_sWEQYlcGcKnJh)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saurabh-kumar135)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saurabhrajput.25072005@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saurabhkumar.dev43@gmail.com)
 
 ---
 
