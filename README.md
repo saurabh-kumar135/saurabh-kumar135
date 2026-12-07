@@ -17,7 +17,6 @@ I am Saurabh, an **AI Systems & MCP Agent Engineer** and **Full-Stack Web Develo
 | [**ai-agent**](https://github.com/saurabh-kumar135/ai-agent) | Autonomous AI agent & tool-calling workflow experiments | Python, LLMs, Tool Calling |
 | [**StudyMate**](https://github.com/saurabh-kumar135/StudyMate) | AI-powered study platform with Gemini AI tutor, quiz generation & analytics | React, Node.js, MongoDB, Gemini AI |
 | [**llm**](https://github.com/saurabh-kumar135/llm) | Transformer LLM implemented from scratch | Python, PyTorch |
-| [**JalRakshak-AI**](https://github.com/saurabh-kumar135/JalRakshak-AI) | Edge IoT water-quality monitoring & multilingual AI governance system (UPCST Grant) | IoT, Edge AI, Python |
 | [**HavenTo**](https://github.com/saurabh-kumar135/HavenTo-Accommodation-Booking-Platform) | Full-stack accommodation booking platform | React, Node.js, MongoDB, Express |
 | [**Sparse Autoencoders (Kaggle)**](https://www.kaggle.com/saurabhkumar135) | Mechanistic interpretability & sparse autoencoder feature analysis | PyTorch, SAEs |
 
